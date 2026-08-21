@@ -1,81 +1,50 @@
-# CellBasedModels.jl
+# SocialDistancingABM
 
-[![Stable](https://img.shields.io/badge/docs-stable-blue.svg)](https://dsb-lab.github.io/CellBasedModels.jl/stable/)
-[![Dev](https://img.shields.io/badge/docs-dev-blue.svg)](https://dsb-lab.github.io/CellBasedModels.jl/dev/)
+Agent-based model for studying social distancing in bacterial populations.
 
-You can find the documentation [**here!**](https://dsb-lab.github.io/CellBasedModels.jl/stable/)
+This repository contains the code used for the simulations and analyses presented in:
 
-The CellBasedModels.jl package aims to help fast-designing and simulation of agent-based models with possibilities to be run in CPU and NVidia GPUs for the efficient computation of large-scale systems. 
+> **Social distancing reduces crowding and bacterial cell death**  
+> Leticia Galera-Laporta, Albert K. Yang, Júlia Vicens-Figueres, Jordi Garcia-Ojalvo, and Gürol M. Süel
 
-The following methods can be implemented in the model:
+## Relation to CellBasedModels.jl
 
- - ODEs
- - SDEs
- - Division
- - Death
- - Coupling to continuum models evolving with PDEs
- - Random events
+This project is based on [CellBasedModels.jl](https://github.com/dsb-lab/CellBasedModels.jl), developed by the dsb-lab.
 
-Check the 
-Examples to get an idea of the capabilities of the package.
+The code in this repository derives from the CellBasedModels.jl codebase with the following common upstream ancestor:
+
+**Commit:** [`c70ac3ef16d366b202211cc115c7fdd7dc393c4f`](https://github.com/dsb-lab/CellBasedModels.jl/commit/c70ac3ef16d366b202211cc115c7fdd7dc393c4f)
+**Date:** July 2, 2024
+
+Since that point, the codebase used in this work has been developed separately and includes modifications and extensions required for the models and simulations presented in the associated manuscript.
+
+The current version of CellBasedModels.jl may therefore differ substantially from the implementation contained in this repository.
 
 ## Installation
 
-You can install the package from the official repositories as:
+This project is implemented in Julia.
 
-```julia
-julia> using Pkg
-julia> Pkg.add("CellBasedModels")
+Clone the repository:
+
+```bash
+git clone https://github.com/dsb-lab/SocialDistancingABM.git
+cd SocialDistancingABM
 ```
 
-or you can install the developer version from Github as:
 
-```julia
-julia> using Pkg
-julia> Pkg.add("https://github.com/dsb-lab/CellBasedModels.jl")
+<!-- 
+## Citation
+
+If you use this code, please cite:
+
+```bibtex
+[Paper citation]
 ```
 
-Alternatively, you can install it from the Pkg REPL:
+A `CITATION.cff` file will also be provided with the repository. -->
 
-```julia
-] add CellBasedModels
-```
+## License
 
-```julia
-] add https://github.com/dsb-lab/CellBasedModels.jl
-```
+See [LICENSE](LICENSE).
 
-## Docker
-
-There are available docker images that already have everything installed with the packages you may need to execute simulations out-of-the-box.
-
-For more information see [this section](https://github.com/dsb-lab/CellBasedModels.jl/tree/master/docker)
-
-## Examples
-
-||||||
-|---|---|---|---|---|
-|**Patterning**|**ICM Development**|**Particle Aggregation**|**Bacterial Colony Growth**|**Bacterial Chemotaxis**|
-|<img src="./docs/src/assets/patterning.gif" width="300" height="300">|<img src="./docs/src/assets/Development.gif" width="300" height="300">|<img src="./docs/src/assets/aggregation.gif" width="300" height="300">|<img src="./docs/src/assets/colony.gif" width="300" height="300">|<img src="./docs/src/assets/chemotaxis.gif" width="300" height="300">|
-
-## Current Limitations
-
-At the present stage of development, the library is not capable of working on batches of data. That means that the size of the simulated models will be limited by the memory disponibility in RAM or the GPU, depending on the platform in which the simulations are being tested. 
-
-Moreover, we can only use GPUs from NVidia as the GPU implementation is based on CUDA.jl.
-
-## Future work
-
-We intend to extend the current version of the package with additional capabilities. Any help is welcome!
-
-### Short term 
-
- - Addition of coupling to continuum systems.
- - Additions of inactive agents to make arbitrary shape boundaries.
- - Add more examples
- - Increase the number of implemented models.
-
-### Long term goals
-
- - Extend GPU capabilities to be used also in other packages.
- - Make optimization methods distributable among different CPU/GPUs.
+This repository contains code derived from CellBasedModels.jl. Please refer to the original [CellBasedModels.jl repository](https://github.com/dsb-lab/CellBasedModels.jl) for information about the original project and its authors.
