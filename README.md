@@ -40,6 +40,4 @@ The current version of CellBasedModels.jl may therefore differ substantially fro
 
 ## License
 
-See [LICENSE](LICENSE).
-
 This repository contains code derived from CellBasedModels.jl. Please refer to the original [CellBasedModels.jl repository](https://github.com/dsb-lab/CellBasedModels.jl) for information about the original project and its authors.
